@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.11621a19.css",
-    "main.js": "/portfolio/static/js/main.de45f809.js",
+    "main.css": "/portfolio/static/css/main.d3dc9bd4.css",
+    "main.js": "/portfolio/static/js/main.35dea3b7.js",
     "static/media/youtubeApp.png": "/portfolio/static/media/youtubeApp.6b70223aa07a0d980960.png",
     "static/media/gymApp.png": "/portfolio/static/media/gymApp.0ce74e9954ce0196220e.png",
     "static/media/instagram_card.png": "/portfolio/static/media/instagram_card.8b866817639af3aae2f3.png",
@@ -13,14 +13,13 @@
     "static/media/github.png": "/portfolio/static/media/github.3b9e32903aa89111875d.png",
     "static/media/html.png": "/portfolio/static/media/html.2ba4fabc69a89a8f71e6.png",
     "static/media/css.png": "/portfolio/static/media/css.69a82c2d9e45c933a9cb.png",
-    "static/media/postgreSQL.png": "/portfolio/static/media/postgreSQL.3374418e147e158387a1.png",
     "static/media/javascript.png": "/portfolio/static/media/javascript.1ccd6ef9bb1f9c84ef00.png",
     "index.html": "/portfolio/index.html",
-    "main.11621a19.css.map": "/portfolio/static/css/main.11621a19.css.map",
-    "main.de45f809.js.map": "/portfolio/static/js/main.de45f809.js.map"
+    "main.d3dc9bd4.css.map": "/portfolio/static/css/main.d3dc9bd4.css.map",
+    "main.35dea3b7.js.map": "/portfolio/static/js/main.35dea3b7.js.map"
   },
   "entrypoints": [
-    "static/css/main.11621a19.css",
-    "static/js/main.de45f809.js"
+    "static/css/main.d3dc9bd4.css",
+    "static/js/main.35dea3b7.js"
   ]
 }
