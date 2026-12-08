@@ -4,19 +4,18 @@ import {
   FaTimes,
   FaGithub,
   FaLinkedin,
-  FaFacebook,
-  FaLinkedinIn,
 } from 'react-icons/fa';
 import { HiOutlineMail } from 'react-icons/hi';
 import { BsFillPersonLinesFill } from 'react-icons/bs';
 import { Link } from 'react-scroll';
+import ThemeToggle from './ThemeToggle';
 
 const Navbar = () => {
   const [nav, setNav] = useState(false);
   const handleClick = () => setNav(!nav);
 
   return (
-    <div className='fixed w-full h-[80px] flex justify-end items-center px-4 bg-[#0a192f] text-gray-300'>
+    <div className='fixed w-full h-[80px] flex justify-end items-center px-4 bg-white text-[#1e293b] shadow-sm dark:bg-[#0a192f] dark:text-gray-300 dark:shadow-none'>
       {/* menu */}
       <ul className='hidden md:flex'>
         <li>
@@ -46,8 +45,11 @@ const Navbar = () => {
         </li>
       </ul>
 
+      {/* Dark mode toggle */}
+      <ThemeToggle />
+
       {/* Hamburger */}
-      <div onClick={handleClick} className='md:hidden z-10'>
+      <div onClick={handleClick} className='md:hidden z-10 ml-4'>
         {!nav ? <FaBars /> : <FaTimes />}
       </div>
 
@@ -56,7 +58,7 @@ const Navbar = () => {
         className={
           !nav
             ? 'hidden'
-            : 'absolute top-0 left-0 w-full h-screen bg-[#0a192f] flex flex-col justify-center items-center'
+            : 'absolute top-0 left-0 w-full h-screen bg-[#f5f7fb] dark:bg-[#0a192f] flex flex-col justify-center items-center'
         }
       >
         <li className='py-6 text-4xl'>
